@@ -1,0 +1,5 @@
+{
+  "name": "JOA Gestion - Système de Gestion Commerciale (Tunisie)",
+  "description": "Une application complète de gestion de stock, achats et ventes conçue pour le marché tunisien avec gestion de la TVA (7%, 13%, 19%) et monnaie en TND.",
+  "requestFramePermissions": []
+}
